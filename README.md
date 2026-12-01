@@ -2,14 +2,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:8e2de2&height=200&section=header&text=Karanveer%20Thour&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%7C%20Web3%20%7C%20Blockchain%20Developer&descAlignY=60&descSize=18" alt="Header" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8E2DE2&center=true&vCenter=true&width=700&lines=Building+modern+web+apps+%E2%9A%9B%EF%B8%8F;Scalable+backends+with+NestJS+%F0%9F%9B%A0%EF%B8%8F;Exploring+Web3+%26+Blockchain+%E2%9B%93%EF%B8%8F;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8E2DE2&center=true&vCenter=true&width=700&lines=Building+modern+web+apps+%E2%9A%9B%EF%B8%8F;Scalable+backends+with+NestJS+%F0%9F%9B%A0%EF%B8%8F;Exploring+Web3+%26+Blockchain+%E2%9B%93%EF%B8%8F;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" />
 
 <br/>
 
-![GitHub](https://img.shields.io/badge/GitHub-Karnveer--wwt-181717?style=for-the-badge&logo=github)
-![Company](https://img.shields.io/badge/Wiseway_Technologies-Full_Stack_Developer-2c5364?style=for-the-badge&logo=briefcase&logoColor=white)
+[![GitHub](https://img.shields.io/badge/GitHub-Karnveer--wwt-181717?style=for-the-badge&logo=github)](https://github.com/Karnveer-wwt)
+![Company](https://img.shields.io/badge/Wiseway_Technologies-Full_Stack_Developer-2c5364?style=for-the-badge)
 ![Web3](https://img.shields.io/badge/Web3-Exploring-8E2DE2?style=for-the-badge&logo=ethereum&logoColor=white)
 ![Profile Views](https://komarev.com/ghpvc/?username=Karnveer-wwt&label=Profile+Views&color=8e2de2&style=for-the-badge)
 
@@ -60,7 +58,7 @@ const karanveer = {
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=for-the-badge)
+![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=for-the-badge&logo=typeorm&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
 ### ⛓️ Web3 & Blockchain
@@ -69,7 +67,7 @@ const karanveer = {
 ![Ethers.js](https://img.shields.io/badge/Ethers.js-2535A0?style=for-the-badge&logo=ethereum&logoColor=white)
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![MetaMask](https://img.shields.io/badge/MetaMask-E2761B?style=for-the-badge&logo=metamask&logoColor=white)
+![MetaMask](https://img.shields.io/badge/MetaMask-E2761B?style=for-the-badge)
 ![Blockchain](https://img.shields.io/badge/Blockchain-121D33?style=for-the-badge&logo=blockchaindotcom&logoColor=white)
 
 ### 🧰 Tools
@@ -103,6 +101,10 @@ A taste of what I'm exploring: connecting a wallet and reading a balance with Et
 import { BrowserProvider, formatEther } from "ethers";
 
 async function getWalletBalance() {
+  if (!window.ethereum) {
+    throw new Error("No Ethereum wallet detected");
+  }
+
   const provider = new BrowserProvider(window.ethereum);
   const signer = await provider.getSigner();
   const balance = await provider.getBalance(await signer.getAddress());
@@ -134,7 +136,11 @@ async function getWalletBalance() {
 
   <br/><br/>
 
-  <img src="https://raw.githubusercontent.com/Karnveer-wwt/Karnveer-wwt/output/github-snake-dark.svg" alt="Contribution snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Karnveer-wwt/Karnveer-wwt/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Karnveer-wwt/Karnveer-wwt/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Karnveer-wwt/Karnveer-wwt/output/github-snake-dark.svg" alt="Contribution snake" />
+  </picture>
 
 </div>
 
